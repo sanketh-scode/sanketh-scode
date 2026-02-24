@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Sanketh 👋
 
-<!--
-**sanketh-scode/sanketh-scode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student  
+💻 Java Developer (Beginner)  
+🚀 Actively seeking Internship Opportunities
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Java
+- Object Oriented Programming
+- ArrayList & Collections
+- Git & GitHub
+
+---
+
+## 📂 Projects
+
+### 🎓 Student Management System
+Console-based Java application to manage student records using OOP concepts.
+
+### 🏦 Bank Management System
+Menu-driven banking system supporting deposit, withdraw and balance operations.
+
+---
+
+## 🌱 Currently Learning
+- Data Structures & Algorithms
+- Advanced Java Concepts
+
+---
+
+## 📫 Contact
+GitHub: https://github.com/sanketh-scode
