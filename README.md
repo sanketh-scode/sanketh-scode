@@ -1,34 +1,68 @@
 # Hi, I'm Sanketh 👋
 
-🎓 Engineering Student  
-💻 Java Developer (Beginner)  
+🎓 Computer Science Engineering Student
+☕ Java Backend Developer — Learning
 🚀 Actively seeking Internship Opportunities
 
 ---
 
 ## 🔧 Skills
-- Java
-- Object Oriented Programming
-- ArrayList & Collections
-- Git & GitHub
+
+* Java
+* Object-Oriented Programming
+* Data Structures & Algorithms
+* Collections Framework
+* SQL & MySQL
+* JDBC
+* Git & GitHub
 
 ---
 
 ## 📂 Projects
 
+### 📚 Library Management System ⭐
+
+Console-based library management application built using **Java, JDBC, and MySQL**.
+
+**Features:**
+
+* Book Management — CRUD operations
+* Member Management — CRUD operations
+* Book Issue & Return
+* SQL JOINs
+* Foreign Keys
+* JDBC Transactions (`commit` / `rollback`)
+* PreparedStatement & ResultSet
+
+🔗 [View Project](https://github.com/sanketh-scode/Library-Management-System)
+
 ### 🎓 Student Management System
-Console-based Java application to manage student records using OOP concepts.
+
+Console-based Java application for managing student records using OOP and Collections.
 
 ### 🏦 Bank Management System
-Menu-driven banking system supporting deposit, withdraw and balance operations.
+
+Menu-driven Java application supporting deposit, withdrawal and balance operations.
 
 ---
 
 ## 🌱 Currently Learning
-- Data Structures & Algorithms
-- Advanced Java Concepts
+
+* Spring Framework
+* Spring Boot
+* REST APIs
+* JPA / Hibernate
+* Backend Web Development
 
 ---
 
-## 📫 Contact
-GitHub: https://github.com/sanketh-scode
+## 🎯 Current Goal
+
+Building strong Java backend skills and progressing towards developing **real-world web applications using Java and Spring Boot**.
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: [sanketh-scode](https://github.com/sanketh-scode)
+* LinkedIn: [Sanketh S](https://www.linkedin.com/in/sanketh-s-b2916530a/)
