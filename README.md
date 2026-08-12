@@ -1,7 +1,7 @@
 # Hi, I'm Sanketh 👋
 
 🎓 Computer Science Engineering Student
-☕ Java Backend Developer — Learning
+💻 Aspiring Software Engineer | Java Backend Developer
 🚀 Actively seeking Internship Opportunities
 
 ---
