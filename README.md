@@ -1,68 +1,98 @@
 # Hi, I'm Sanketh 👋
 
-🎓 Computer Science Engineering Student
-💻 Aspiring Software Engineer | Java Backend Developer
-🚀 Actively seeking Internship Opportunities
+🎓 **Computer Science Engineering Student**
+💻 **Aspiring Software Engineer | Java Backend Developer**
+🚀 **Actively Seeking Internship Opportunities**
 
 ---
 
 ## 🔧 Skills
 
+### ☕ Java Backend
+
 * Java
+* Spring Boot
+* REST APIs
+
+### 🗄️ Database & Connectivity
+
+* SQL & MySQL
+* JDBC
+* JPA
+* Hibernate
+
+### 🧠 Core Concepts
+
 * Object-Oriented Programming
 * Data Structures & Algorithms
 * Collections Framework
-* SQL & MySQL
-* JDBC
+* Problem Solving
+
+### 🤖 AI & Development
+
+* AI-Assisted Coding
+* AI-Assisted Debugging
+* AI-Assisted Problem Solving
+
+### 🌐 Other
+
+* Python
+* HTML
+* CSS
 * Git & GitHub
 
 ---
 
 ## 📂 Projects
 
-### 📚 Library Management System ⭐
+### 🛒 E-Commerce Application ⭐
 
-Console-based library management application built using **Java, JDBC, and MySQL**.
+Full-stack e-commerce application with a **Java & Spring Boot backend** and React frontend.
 
-**Features:**
+**Highlights:**
 
-* Book Management — CRUD operations
-* Member Management — CRUD operations
-* Book Issue & Return
+* Java & Spring Boot backend
+* REST APIs
+* Product management
+* Product details, pricing and categories
+* Stock availability
+* Product image handling
+* Frontend and backend integration
+* AI-assisted frontend development
+
+🔗 [View Project](https://github.com/sanketh-scode/Ecom_project)
+
+### 📚 Library Management System
+
+Java application built using **JDBC and MySQL**.
+
+**Highlights:**
+
+* CRUD operations
+* Book and member management
+* Book issue and return
 * SQL JOINs
-* Foreign Keys
-* JDBC Transactions (`commit` / `rollback`)
+* Foreign keys
+* JDBC transactions
 * PreparedStatement & ResultSet
 
 🔗 [View Project](https://github.com/sanketh-scode/Library-Management-System)
 
-### 🎓 Student Management System
+---
 
-Console-based Java application for managing student records using OOP and Collections.
+## 📈 Coding & Learning
 
-### 🏦 Bank Management System
-
-Menu-driven Java application supporting deposit, withdrawal and balance operations.
+I use GitHub to showcase my projects, coding practice, problem-solving work, and continuous progress in software development.
 
 ---
 
-## 🌱 Currently Learning
+## 🎯 Goal
 
-* Spring Framework
-* Spring Boot
-* REST APIs
-* JPA / Hibernate
-* Backend Web Development
-
----
-
-## 🎯 Current Goal
-
-Building strong Java backend skills and progressing towards developing **real-world web applications using Java and Spring Boot**.
+Building strong **Java backend development** skills and progressing towards developing real-world web applications using **Java and Spring Boot**.
 
 ---
 
 ## 📫 Connect With Me
 
-* GitHub: [sanketh-scode](https://github.com/sanketh-scode)
-* LinkedIn: [Sanketh S](https://www.linkedin.com/in/sanketh-s-b2916530a/)
+* 💻 GitHub: [sanketh-scode](https://github.com/sanketh-scode)
+* 🔗 LinkedIn: [Sanketh S](https://www.linkedin.com/in/sanketh-s-b2916530a/)
